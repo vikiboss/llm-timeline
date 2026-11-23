@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-18",
+  "lastUpdated": "2026-11-23",
   "sources": [
     "https://models.dev/api.json",
     "https://openai.com/news",
@@ -15,6 +15,22 @@
     "https://ai.meta.com/blog"
   ],
   "models": [
+    {
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "company": "zhipu",
+      "releaseDate": "2026-11-23",
+      "inputs": [
+        "text",
+        "image",
+        "video",
+        "pdf"
+      ],
+      "category": "chat",
+      "level": "flagship",
+      "icon": "zhipu",
+      "note": "GLM 5.3 之后的新一代旗舰，主打长程编码与 Agent 任务，100 万 token 上下文"
+    },
     {
       "id": "gemini-4-neon",
       "name": "Gemini 4 Neon",
