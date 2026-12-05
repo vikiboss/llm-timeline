@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-12-04",
   "sources": [
     "https://models.dev/api.json",
     "https://openai.com/news",
@@ -15,6 +15,65 @@
     "https://ai.meta.com/blog"
   ],
   "models": [
+    {
+      "id": "qwen-4-35b-a3b",
+      "name": "Qwen 4 35B-A3B",
+      "company": "alibaba",
+      "releaseDate": "2026-12-04",
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ],
+      "category": "chat",
+      "level": "minor",
+      "icon": "qwen",
+      "note": "Qwen 4 小型 MoE（35B 总参数、3B 激活），支持视觉与视频输入，100 万 token 上下文，开源权重",
+      "cost": {
+        "input": 0.06,
+        "output": 0.36,
+        "cacheRead": 0.003
+      }
+    },
+    {
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "company": "minimax",
+      "releaseDate": "2026-12-03",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "category": "chat",
+      "level": "flagship",
+      "icon": "minimax",
+      "note": "MiniMax 旗舰原生多模态模型，100 万 token 上下文，面向长程编码与 Agent 任务",
+      "cost": {
+        "input": 0.8,
+        "output": 3.1,
+        "cacheRead": 0.05
+      }
+    },
+    {
+      "id": "step-5",
+      "name": "Step 5",
+      "company": "stepfun",
+      "releaseDate": "2026-12-01",
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ],
+      "category": "chat",
+      "level": "flagship",
+      "icon": "stepfun",
+      "note": "阶跃新一代旗舰，原生文本、图像与视频输入，100 万 token 上下文，面向 Agent 与编码",
+      "cost": {
+        "input": 1.05043,
+        "output": 3.00124,
+        "cacheRead": 0.10504
+      }
+    },
     {
       "id": "glm-5.4",
       "name": "GLM-5.4",
