@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-24",
   "sources": [
     "https://models.dev/api.json",
     "https://openai.com/news",
@@ -15,6 +15,156 @@
     "https://ai.meta.com/blog"
   ],
   "models": [
+    {
+      "id": "hy4-1-flash",
+      "name": "Hy4.1 Flash",
+      "company": "tencent",
+      "releaseDate": "2026-12-24",
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ],
+      "category": "chat",
+      "level": "minor",
+      "icon": "hunyuan",
+      "note": "混元 Hy4 Flash 的 4.1 更新，220B 总参数 / 12B 激活的多模态 MoE，强化知识工作、前端开发与 Computer Use",
+      "cost": {
+        "input": 0.07,
+        "output": 0.281,
+        "cacheRead": 0.003
+      }
+    },
+    {
+      "id": "kimi-k3-2-flash",
+      "name": "Kimi K3.2 Flash",
+      "company": "moonshot",
+      "releaseDate": "2026-12-22",
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ],
+      "category": "chat",
+      "level": "minor",
+      "icon": "kimi",
+      "note": "Kimi K3.2 系列的轻量快速档，1M token 上下文，常驻推理，面向日常编码与 Agent 任务"
+    },
+    {
+      "id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "company": "anthropic",
+      "releaseDate": "2026-12-21",
+      "inputs": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "category": "chat",
+      "level": "flagship",
+      "icon": "claude",
+      "note": "接替 Claude Opus 5.5 的旗舰，1M token 上下文，主打长程 Agent 编码，定价不变",
+      "cost": {
+        "input": 4,
+        "output": 20,
+        "cacheRead": 0.2
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "company": "anthropic",
+      "releaseDate": "2026-12-21",
+      "inputs": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "category": "chat",
+      "level": "major",
+      "icon": "claude",
+      "note": "1M token 上下文，支持可调思考强度、工具调用与结构化输出，面向日常编码与 Agent 工作流",
+      "cost": {
+        "input": 2,
+        "output": 10,
+        "cacheRead": 0.1
+      }
+    },
+    {
+      "id": "muse-glimmer-1-5",
+      "name": "Muse Glimmer 1.5",
+      "company": "meta",
+      "releaseDate": "2026-12-18",
+      "inputs": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "category": "chat",
+      "level": "minor",
+      "icon": "muse",
+      "note": "30B 稠密开源权重多模态模型，由 Muse Wonder 蒸馏而来，1M token 上下文，面向本地 Agent 与编码",
+      "cost": {
+        "input": 0.3,
+        "output": 1.2,
+        "cacheRead": 0.04
+      }
+    },
+    {
+      "id": "stepaudio-3-chat",
+      "name": "StepAudio 3 Chat",
+      "company": "stepfun",
+      "releaseDate": "2026-12-18",
+      "inputs": [
+        "text",
+        "audio"
+      ],
+      "category": "speech",
+      "level": "minor",
+      "icon": "stepfun",
+      "note": "语音理解对话模型，理解语气与上下文并调用工具，以文本回复",
+      "cost": {
+        "input": 0.4022,
+        "output": 3.2772,
+        "cacheRead": 0.10427
+      }
+    },
+    {
+      "id": "gemini-helium",
+      "name": "Gemini Helium",
+      "company": "google",
+      "releaseDate": "2026-12-18",
+      "inputs": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "category": "chat",
+      "level": "major",
+      "icon": "gemini",
+      "note": "Gemini 4 Hydrogen 的高效继任者，1M token 上下文，五档思考深度，面向高吞吐与并行子 Agent",
+      "cost": {
+        "input": 1.5,
+        "output": 7.5,
+        "cacheRead": 0.075
+      }
+    },
+    {
+      "id": "lyria-4",
+      "name": "Lyria 4",
+      "company": "google",
+      "releaseDate": "2026-12-15",
+      "inputs": [
+        "text",
+        "audio"
+      ],
+      "category": "audio",
+      "level": "major",
+      "icon": "gemini",
+      "note": "Google 音乐生成模型，可生成 45 秒至 5 分钟完整歌曲，经 Gemini API 提供"
+    },
     {
       "id": "deepseek-v4.1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
